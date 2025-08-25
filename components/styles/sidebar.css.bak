@@ -1,0 +1,201 @@
+.sidebar {
+    height: 100vh;
+    background: linear-gradient(150deg, 
+        rgba(15, 23, 42, 0.97) 0%,
+        rgba(30, 41, 59, 0.95) 100%
+    );
+    color: white;
+    padding: 10px 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 5px 0 25px rgba(0, 0, 0, 0.15);
+    width: 280px;
+    border-right: 1px solid rgba(228, 176, 74, 0.08);
+    backdrop-filter: blur(10px);
+    overflow: visible;
+}
+
+.sidebar .nav-link {
+    color: #ffffff;
+    padding: 8px 20px;
+    margin: 1px 15px;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    line-height: 1.2;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    font-weight: 400;
+    position: relative;
+    background: rgba(228, 176, 74, 0.02);
+    font-size: 0.9em;
+    border: 1px solid transparent;
+}
+
+.sidebar .nav-link:hover {
+    background: rgba(228, 176, 74, 0.1);
+    color: #e4b04a;
+    transform: translateX(5px);
+    border: 1px solid rgba(228, 176, 74, 0.15);
+    box-shadow: 0 4px 12px rgba(228, 176, 74, 0.1);
+}
+
+.sidebar .nav-link::before {
+    content: '';
+    position: absolute;
+    left: -15px;
+    top: 50%;
+    transform: translateY(-50%) scaleX(0);
+    width: 5px;
+    height: 70%;
+    background: #e4b04a;
+    border-radius: 0 3px 3px 0;
+    transition: transform 0.3s ease;
+}
+
+.sidebar .nav-link:hover::before {
+    transform: translateY(-50%) scaleX(1);
+}
+
+.sidebar .nav-link i {
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 10px;
+    font-size: 1em;
+    color: rgba(228, 176, 74, 0.7);
+    transition: all 0.3s ease;
+}
+
+.sidebar .nav-link:hover i {
+    color: #e4b04a;
+    transform: scale(1.1);
+}
+
+.sidebar .nav-link:hover {
+    background-color: #34495e;
+    border-radius: 3px;
+    padding-left: 18px;
+}
+
+.sidebar .nav-link i {
+    margin-right: 8px;
+    width: 16px;
+    text-align: center;
+}
+
+.logo-container {
+    padding: 8px 20px;
+    margin-bottom: 12px;
+    background: rgba(228, 176, 74, 0.05);
+    position: relative;
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(228, 176, 74, 0.1);
+    border-radius: 12px;
+    margin: 0 10px 12px;
+}
+
+.logo-container::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 20px;
+    right: 20px;
+    height: 1px;
+    background: linear-gradient(90deg, 
+        transparent 0%, 
+        rgba(228, 176, 74, 0.3) 50%, 
+        transparent 100%
+    );
+}
+
+.logo-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.company-logo {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+.logo-text {
+    text-align: left;
+    flex: 1;
+}
+
+.logo-text h4 {
+    color: #e4b04a;
+    margin: 0;
+    font-size: 1.1em;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.logo-text p {
+    color: rgba(228, 176, 74, 0.7);
+    margin: 4px 0 0;
+    font-size: 0.75em;
+    letter-spacing: 0.3px;
+}
+
+.logo-container h4 {
+    font-size: 1em;
+    margin-bottom: 0;
+}
+
+.logo-container p {
+    font-size: 0.75em;
+    margin-bottom: 3px;
+    color: #95a5a6;
+}
+
+.menu-section {
+    margin-bottom: 8px;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-section:not(:last-child) {
+    border-bottom: 1px solid rgba(228, 176, 74, 0.15);
+    padding-bottom: 5px;
+    margin-bottom: 5px;
+}
+
+.menu-section nav {
+    padding: 0 5px;
+}
+
+.menu-title {
+    font-size: 0.7em;
+    text-transform: uppercase;
+    color: #e4b04a;
+    padding: 4px 15px 3px;
+    margin: 3px 0 2px;
+    font-weight: 700;
+    letter-spacing: 0.7px;
+    position: relative;
+    border-left: 3px solid #e4b04a;
+    background: rgba(228, 176, 74, 0.1);
+}
+
+.menu-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 15px;
+    right: 15px;
+    height: 1px;
+    background: linear-gradient(to right, #3498db, transparent);
+}

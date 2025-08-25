@@ -1,0 +1,291 @@
+.content-cont > * {
+    min-height: unset;
+    height: auto;
+    padding-top: 1rem !important;
+    padding-bottom: 1rem !important;
+}
+.dashboard-section .card {
+    min-height: 120px;
+    height: 120px;
+    padding: 0.5rem 1rem;
+}
+.dashboard-section .card-body {
+    padding: 0.5rem 0.5rem;
+}
+.quick-actions .action-btn {
+    min-height: 60px;
+    height: 60px;
+    padding: 0.5rem;
+    font-size: 0.95rem;
+}
+.main-header .quick-actions {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    justify-content: flex-end;
+    padding-right: 1.5rem;
+}
+.main-header .calendar-container,
+.main-header .search-container,
+.main-header .notification-container,
+.main-header .user-profile-container {
+    margin: 0 0.5rem;
+}
+.main-header .search-container {
+    min-width: 220px;
+}
+.main-header .user-profile-container {
+    min-width: 160px;
+}
+/* Disposition en colonne pour les éléments d'actions rapides uniquement sur le dashboard */
+/* Disposition horizontale pour la navbar (header) */
+.main-header .quick-actions {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+}
+/* Si tu veux une disposition verticale ailleurs, utilise une classe dédiée sur le contenu principal */
+/* Styles déplacés depuis dashboard.html */
+.modern-dashboard .dashboard-title {
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+.modern-dashboard .dashboard-desc {
+    font-size: 1.1rem;
+}
+/* Groupe des propriétés de .content-cont */
+.content-cont {
+    margin-top: -3rem;
+    padding: 2rem;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+.gradient-card {
+    background: linear-gradient(135deg, #f8fafc 60%, #e9ecef 100%);
+    transition: box-shadow 0.2s;
+}
+.gradient-blue {
+    background: linear-gradient(135deg, #e3f0ff 60%, #c9e7ff 100%);
+}
+.gradient-green {
+    background: linear-gradient(135deg, #e6fff2 60%, #c6f7e2 100%);
+}
+.gradient-cyan {
+    background: linear-gradient(135deg, #e0f7fa 60%, #b2ebf2 100%);
+}
+.gradient-purple {
+    background: linear-gradient(135deg, #f3e8ff 60%, #e1cfff 100%);
+}
+.icon-circle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    font-size: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+.card-header {
+    font-size: 1.1rem;
+}
+.card {
+    border-radius: 1rem;
+}
+.btn {
+    border-radius: 0.7rem;
+    font-weight: 500;
+}
+.btn i {
+    font-size: 1rem;
+}
+/* Styles pour la page du dashboard */
+/* La section dashboard utilise .content-cont pour le style principal */
+.dashboard-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #2a3b4d;
+    margin-bottom: 1rem;
+}
+.dashboard-desc {
+    font-size: 1.1rem;
+    color: #555;
+    margin-bottom: 2rem;
+}
+
+:root {
+    --primary: #4361ee;
+    --secondary: #6c757d;
+    --success: #38b000;
+    --info: #00b4d8;
+    --warning: #f9c74f;
+    --danger: #ef476f;
+    --light: #f8f9fa;
+    --dark: #212529;
+}
+
+body {
+    background-color: #f5f7fb;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.dashboard-section {
+    background: #fff;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    margin-bottom: 25px;
+}
+
+.dashboard-title {
+    font-weight: 700;
+    color: #2d3a80;
+    font-size: 1.75rem;
+}
+
+.dashboard-desc {
+    color: #6c757d;
+    font-size: 1.05rem;
+}
+
+.card {
+    border-radius: 12px;
+    border: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15) !important;
+}
+
+.gradient-card {
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.gradient-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0.1;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 320'%3E%3Cpath fill='%23ffffff' fill-opacity='0.2' d='M0,128L48,117.3C96,107,192,85,288,112C384,139,480,213,576,218.7C672,224,768,160,864,138.7C960,117,1056,139,1152,149.3C1248,160,1344,160,1392,160L1440,160L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z'%3E%3C/path%3E%3C/svg%3E");
+    background-size: cover;
+}
+
+.gradient-blue {
+    background: linear-gradient(135deg, #4361ee 0%, #3a0ca3 100%);
+}
+
+.gradient-green {
+    background: linear-gradient(135deg, #38b000 0%, #007f5f 100%);
+}
+
+.gradient-cyan {
+    background: linear-gradient(135deg, #00b4d8 0%, #0077b6 100%);
+}
+
+.gradient-purple {
+    background: linear-gradient(135deg, #7209b7 0%, #560bad 100%);
+}
+
+.card-title {
+    font-weight: 600;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.card-title i {
+    font-size: 1.2rem;
+    background: rgba(255, 255, 255, 0.2);
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card h2 {
+    font-weight: 700;
+    font-size: 2.2rem;
+    margin-bottom: 5px;
+}
+
+.card small {
+    font-size: 0.85rem;
+    opacity: 0.9;
+}
+
+.stats-change {
+    display: inline-flex;
+    align-items: center;
+    font-size: 0.85rem;
+    font-weight: 500;
+    padding: 3px 8px;
+    border-radius: 20px;
+    margin-top: 5px;
+}
+
+.stats-change.positive {
+    background: rgba(255, 255, 255, 0.25);
+}
+
+.stats-change.negative {
+    background: rgba(0, 0, 0, 0.1);
+}
+
+.quick-actions {
+    margin-top: 30px;
+}
+
+.action-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: #f8f9fa;
+    border-radius: 10px;
+    padding: 15px 10px;
+    text-align: center;
+    transition: all 0.3s ease;
+    height: 100%;
+    border: 1px solid #e9ecef;
+}
+
+.action-btn:hover {
+    background: #e9ecef;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.action-btn i {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: var(--primary);
+}
+
+.action-btn span {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #495057;
+}
+
+@media (max-width: 992px) {
+    .card h2 {
+        font-size: 1.8rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .dashboard-title {
+        font-size: 1.5rem;
+    }
+}

@@ -1,0 +1,112 @@
+/* Styles pour le composant de contenu dynamique */
+.dynamic-content {
+    position: relative;
+    transition: all 0.3s ease-in-out;
+}
+
+/* Animation de chargement */
+.dynamic-loading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 200px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Personnalisation du spinner */
+.spinner-border {
+    width: 3rem;
+    height: 3rem;
+    color: var(--primary-color, #007bff);
+}
+
+/* Styles pour les messages d'erreur */
+.dynamic-error {
+    text-align: center;
+    padding: 2rem;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.dynamic-error i {
+    font-size: 3rem;
+    color: #dc3545;
+    margin-bottom: 1rem;
+}
+
+.dynamic-error p {
+    color: #6c757d;
+    margin-bottom: 1.5rem;
+}
+
+.dynamic-error .btn-retry {
+    padding: 0.5rem 2rem;
+    border-radius: 20px;
+    transition: all 0.2s ease;
+}
+
+.dynamic-error .btn-retry:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Animations de transition */
+[data-dynamic-content] {
+    opacity: 1;
+    transition: opacity 0.3s ease-in-out;
+}
+
+[data-dynamic-content].loading {
+    opacity: 0.6;
+}
+
+/* Animation d'entrée pour le nouveau contenu */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.dynamic-content-enter {
+    animation: fadeIn 0.3s ease-out forwards;
+}
+
+/* Skeleton loading animation */
+.skeleton-loading {
+    position: relative;
+    overflow: hidden;
+    background: #f0f0f0;
+    border-radius: 4px;
+}
+
+.skeleton-loading::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    transform: translateX(-100%);
+    background: linear-gradient(
+        90deg,
+        rgba(255, 255, 255, 0) 0%,
+        rgba(255, 255, 255, 0.2) 20%,
+        rgba(255, 255, 255, 0.5) 60%,
+        rgba(255, 255, 255, 0) 100%
+    );
+    animation: shimmer 2s infinite;
+}
+
+@keyframes shimmer {
+    100% {
+        transform: translateX(100%);
+    }
+}

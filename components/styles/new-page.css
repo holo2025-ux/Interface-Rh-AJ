@@ -1,0 +1,348 @@
+/* Suppression du style jauge RH et correction des erreurs */
+.dashboard-row .card-body i {
+    font-size: 1.1rem;
+    margin-bottom: 0.15em;
+}
+.dashboard-row h6 {
+    font-size: 0.75rem;
+    margin-bottom: 0.15em;
+    font-weight: 500;
+}
+.dashboard-row h2 {
+    font-size: 1rem;
+    margin: 0.08em 0;
+    font-weight: 600;
+}
+
+/* Dashboard compact et harmonieux */
+/* Dashboard classique */
+.dashboard-row {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 0.2rem;
+    height: 12vh;
+    min-height: 70px;
+}
+/* Titres dashboard classiques */
+.dashboard-row h6 {
+    font-size: 1rem;
+    margin-bottom: 0.2em;
+    font-weight: 500;
+}
+/* Valeurs dashboard classiques */
+.dashboard-row h2 {
+    font-size: 1.5rem;
+    margin: 0.1em 0;
+    font-weight: 600;
+}
+/* Textes dashboard classiques */
+.dashboard-row p {
+    font-size: 1rem;
+    margin-bottom: 0;
+    font-weight: 400;
+}
+.app-container {
+    display: flex;
+    min-height: 100vh;
+    background-color: #f8f9fa;
+}
+
+/* Styles du contenu principal */
+.main-content {
+    flex: 1;
+    padding: 2em 1em 0 1em;
+    margin-left: 250px; /* Largeur de la sidebar */
+    margin-top: 57px; /* Hauteur de la navbar */
+    max-width: 900px;
+    min-height: calc(100vh - 57px);
+    max-height: calc(100vh - 57px);
+    box-sizing: border-box;
+    background: #f8f9fa;
+    overflow: hidden;
+}
+
+/* Styles des cartes */
+.card {
+    border-radius: 10px;
+    border: none;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+/* Styles déplacés depuis new-page.html */
+.dashboard-row {
+    height: 18vh;
+    min-height: 120px;
+    gap: 0rem;
+}
+.card-dashboard-inner {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    border: none;
+    width: 100%;
+    height: 100%;
+    min-height: 60px;
+    flex-basis: 120px;
+    max-width: 120px;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+.dashboard-card-body {
+    width: 100%;
+    box-sizing: border-box;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1px;
+    margin-top: 0;
+}
+
+/* Icônes dans les cards dashboard */
+.card-body i {
+    font-size: 1.2rem;
+    margin-bottom: 0.2em;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 10px;
+    size: 5px;
+}
+.dashboard-card-title {
+    font-size: 9px;
+    text-align: center;
+    left: 5px;
+    margin-top: 7px;
+}
+.dashboard-card-value {
+    font-size: 2rem;
+    width: 100%;
+    margin-top: 10px;
+}
+.dashboard-table-card {
+    height: 22vh;
+    min-height: 160px;
+    margin-top: 10px;
+}
+.dashboard-table-title {
+    font-size: 1.1rem;
+}
+.dashboard-table {
+    font-size: 0.95rem;
+}
+.dashboard-graph-card {
+    height: 22vh;
+    min-height: 160px;
+}
+.dashboard-graph-header {
+    height: 2.5rem;
+}
+.dashboard-graph-title {
+    font-size: 1.1rem;
+}
+.dashboard-graph-body {
+    height: calc(100% - 2.5rem);
+    min-height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.dashboard-graph-canvas {
+    width: 130px !important;
+    height: 130px !important;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+/* Styles pour les boutons */
+.btn-custom {
+    padding: 8px 16px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.btn-custom:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Styles des tableaux */
+.table {
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.table thead th {
+    background-color: #f8f9fa;
+    border-bottom: 2px solid #dee2e6;
+    color: #495057;
+}
+
+/* Styles des formulaires */
+.form-control {
+    border-radius: 6px;
+    border: 1px solid #ced4da;
+    padding: 8px 12px;
+}
+
+.form-control:focus {
+    border-color: #80bdff;
+    box-shadow: 0 0 0 0.2rem rgba(0,123,255,0.25);
+}
+
+/* Styles des alertes et notifications */
+.alert {
+    border-radius: 8px;
+    border: none;
+    margin-bottom: 1rem;
+}
+
+/* Styles pour les icônes */
+.icon {
+    margin-right: 8px;
+    vertical-align: middle;
+}
+
+/* Animation des transitions */
+.fade-enter {
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+.fade-enter-active {
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 300ms, transform 300ms;
+}
+
+/* Style des badges et étiquettes */
+.badge {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-weight: 500;
+}
+
+/* Style des listes */
+.list-group-item {
+    border-left: none;
+    border-right: none;
+    padding: 12px 20px;
+}
+
+.list-group-item:first-child {
+    border-top: none;
+}
+
+.list-group-item:last-child {
+    border-bottom: none;
+}
+
+/* Styles des liens de navigation */
+.nav-link {
+    color: #495057;
+    transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+    color: #007bff;
+}
+
+/* Style des en-têtes de section */
+.section-header {
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #dee2e6;
+}
+
+/* Style des tooltips personnalisés */
+.custom-tooltip {
+    position: relative;
+    display: inline-block;
+}
+
+.custom-tooltip .tooltip-text {
+    visibility: hidden;
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 5px 10px;
+    border-radius: 6px;
+    position: absolute;
+    z-index: 1;
+    bottom: 125%;
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.custom-tooltip:hover .tooltip-text {
+    visibility: visible;
+    opacity: 1;
+}
+
+.card-dash {
+    flex: 1 1 15%;
+    min-width: 160px;
+    max-width: 200px;
+    margin: 0 0.5vw;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: box-shadow 0.2s;
+    height: 100%;
+    overflow: hidden;
+}
+.card-dash-inner {
+    padding: 1.2em 0.8em;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.card-dash-body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.card-dash-titre {
+    font-size: 1em;
+    font-weight: 500;
+    margin-bottom: 0.3em;
+    color: #333;
+}
+.card-dash-val {
+    font-size: 2em;
+    font-weight: bold;
+    color: #007bff;
+}
+.content-cont {
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 1em;
+    overflow: hidden;
+}
+.dash-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1vw;
+    margin-bottom: 1em;
+    width: 100%;
+    max-height: 13vh;
+    align-items: stretch;
+    overflow: hidden;
+}

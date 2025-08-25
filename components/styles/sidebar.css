@@ -1,0 +1,110 @@
+/* Base */
+.sidebar-main {
+    height: 100vh;
+    width: 250px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: linear-gradient(150deg, rgba(15, 23, 42, 0.97), rgba(30, 41, 59, 0.95));
+    color: white;
+    display: flex;
+    flex-direction: column;
+
+    overflow-y: auto;
+    z-index: 1000;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+}
+
+/* Logo */
+.logo-container {
+    padding: 10px 15px;
+    background: rgba(15, 23, 42, 0.98);
+    border-bottom: 1px solid rgba(228, 176, 74, 0.08);
+}
+
+.logo-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.company-logo { width: 32px; }
+
+.logo-text h4 {
+    font-size: 1rem;
+    color: rgba(228, 176, 74, 0.9);
+    margin: 0;
+}
+
+.logo-text p {
+    font-size: 0.7rem;
+    color: rgba(255, 255, 255, 0.7);
+    margin: 0;
+}
+
+/* Menu */
+.menu-section {
+    padding: 4px 0;
+    margin-bottom: 4px;
+}
+
+.menu-title {
+    color: rgba(228, 176, 74, 0.8);
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 5px 16px 3px;
+    margin: 0;
+}
+
+/* Navigation */
+.nav {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-link {
+    color: rgba(255, 255, 255, 0.7);
+    padding: 5px 16px;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    font-size: 0.8rem;
+    min-height: 32px;
+    transition: all 0.3s ease;
+}
+
+.nav-link i {
+    font-size: 0.85rem;
+    width: 22px;
+    margin-right: 10px;
+    color: rgba(228, 176, 74, 0.6);
+    transition: transform 0.2s;
+}
+
+/* États */
+.nav-link:hover {
+    color: rgba(228, 176, 74, 0.9);
+    background: rgba(228, 176, 74, 0.1);
+    transform: translateX(3px);
+}
+
+.nav-link:hover i { transform: translateX(2px); }
+
+.nav-link.active {
+    color: rgba(228, 176, 74, 1);
+    background: rgba(228, 176, 74, 0.15);
+    border-right: 2px solid rgba(228, 176, 74, 0.8);
+    font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .sidebar-main {
+        transform: translateX(-100%);
+        transition: transform 0.3s ease-in-out;
+    }
+    .sidebar-main.active { transform: translateX(0); }
+}

@@ -1,0 +1,98 @@
+/* Animations fluides pour la navbar */
+.quick-actions > * {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Animation du bouton de recherche */
+.search-container {
+    position: relative;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.search-input {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.search-input:focus {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Animation des notifications */
+.notification-icon {
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.notification-icon:hover {
+    transform: translateY(-2px);
+}
+
+.notification-badge {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Animation du profil utilisateur */
+.user-profile {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.user-profile:hover {
+    transform: translateY(-1px);
+}
+
+.user-profile .profile-image {
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.user-profile:hover .profile-image {
+    transform: scale(1.05);
+}
+
+/* Animation du calendrier */
+.calendar-trigger {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.calendar-trigger:hover {
+    transform: translateY(-1px);
+}
+
+/* Animation des dropdowns */
+.profile-dropdown, .calendar-dropdown {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    transform-origin: top center;
+    opacity: 0;
+    transform: translateY(-10px) scale(0.95);
+    pointer-events: none;
+}
+
+.profile-dropdown.show, .calendar-dropdown.show {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    pointer-events: auto;
+}
+
+/* Animation du bouton toggle sidebar */
+.sidebar-toggle {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.sidebar-toggle:hover {
+    transform: rotate(180deg);
+}
+
+/* Animation du fil d'Ariane */
+.breadcrumb-item {
+    transition: color 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.breadcrumb-item a:hover {
+    color: rgba(228, 176, 74, 0.9);
+}
+
+/* Effet de pression sur les boutons */
+button:active, 
+.nav-link:active,
+.user-profile:active {
+    transform: scale(0.98);
+}

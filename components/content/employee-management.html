@@ -1,0 +1,275 @@
+<!-- Page de gestion du personnel -->
+<div class="content-wrapper fade-in">
+    <!-- En-tête de la page -->
+    <div class="page-header mb-4">
+        <h2>Gestion du Personnel</h2>
+        <div class="header-actions">
+            <button class="btn btn-primary">
+                <i class="fas fa-plus"></i> Ajouter un employé
+            </button>
+            <button class="btn btn-outline-secondary">
+                <i class="fas fa-download"></i> Exporter
+            </button>
+        </div>
+    </div>
+
+    <!-- Filtres et recherche -->
+    <div class="filters-section mb-4">
+        <div class="row align-items-center">
+            <div class="col-md-4">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" class="form-control" placeholder="Rechercher un employé...">
+                </div>
+            </div>
+            <div class="col-md-8">
+                <div class="filter-buttons">
+                    <select class="form-select me-2">
+                        <option value="">Département</option>
+                        <option>Marketing</option>
+                        <option>Technique</option>
+                        <option>RH</option>
+                        <option>Finance</option>
+                    </select>
+                    <select class="form-select me-2">
+                        <option value="">Statut</option>
+                        <option>Actif</option>
+                        <option>En congé</option>
+                        <option>En formation</option>
+                    </select>
+                    <button class="btn btn-outline-primary">
+                        <i class="fas fa-filter"></i> Filtrer
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Liste des employés -->
+    <div class="employee-list">
+        <div class="table-responsive">
+            <table class="table table-hover">
+                <thead>
+                    <tr>
+                        <th>Employé</th>
+                        <th>Département</th>
+                        <th>Poste</th>
+                        <th>Date d'embauche</th>
+                        <th>Statut</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <div class="d-flex align-items-center">
+                                <div class="avatar me-3">JD</div>
+                                <div>
+                                    <div class="fw-bold">John Doe</div>
+                                    <div class="text-muted small">john.doe@neo-industry.com</div>
+                                </div>
+                            </div>
+                        </td>
+                        <td>Marketing</td>
+                        <td>Chef de projet</td>
+                        <td>15 Jan 2024</td>
+                        <td><span class="badge bg-success">Actif</span></td>
+                        <td>
+                            <div class="action-buttons">
+                                <button class="btn btn-sm btn-light" title="Éditer">
+                                    <i class="fas fa-edit"></i>
+                                </button>
+                                <button class="btn btn-sm btn-light" title="Voir le profil">
+                                    <i class="fas fa-user"></i>
+                                </button>
+                                <button class="btn btn-sm btn-light" title="Documents">
+                                    <i class="fas fa-folder"></i>
+                                </button>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="d-flex align-items-center">
+                                <div class="avatar me-3">ML</div>
+                                <div>
+                                    <div class="fw-bold">Marie Laurent</div>
+                                    <div class="text-muted small">m.laurent@neo-industry.com</div>
+                                </div>
+                            </div>
+                        </td>
+                        <td>RH</td>
+                        <td>Responsable RH</td>
+                        <td>03 Mar 2023</td>
+                        <td><span class="badge bg-warning">En congé</span></td>
+                        <td>
+                            <div class="action-buttons">
+                                <button class="btn btn-sm btn-light" title="Éditer">
+                                    <i class="fas fa-edit"></i>
+                                </button>
+                                <button class="btn btn-sm btn-light" title="Voir le profil">
+                                    <i class="fas fa-user"></i>
+                                </button>
+                                <button class="btn btn-sm btn-light" title="Documents">
+                                    <i class="fas fa-folder"></i>
+                                </button>
+                            </div>
+                        </td>
+                    </tr>
+                    <!-- Ajoutez d'autres lignes d'employés ici -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Pagination -->
+    <div class="pagination-section mt-4">
+        <nav aria-label="Page navigation">
+            <ul class="pagination justify-content-center">
+                <li class="page-item disabled">
+                    <a class="page-link" href="#" tabindex="-1">Précédent</a>
+                </li>
+                <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                <li class="page-item"><a class="page-link" href="#">2</a></li>
+                <li class="page-item"><a class="page-link" href="#">3</a></li>
+                <li class="page-item">
+                    <a class="page-link" href="#">Suivant</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+</div>
+
+<style>
+/* Styles spécifiques à la page de gestion des employés */
+.content-wrapper {
+    padding: 20px;
+    animation: fadeIn 0.3s ease-out;
+}
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    flex-shrink: 0;
+}
+
+.header-actions {
+    display: flex;
+    gap: 10px;
+}
+
+/* Ajustements pour éviter le scroll */
+.content-wrapper {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.filters-section {
+    flex-shrink: 0;
+    margin-bottom: 15px;
+}
+
+.employee-list {
+    flex: 1;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+.table-responsive {
+    height: calc(100vh - 250px); /* Ajuster selon vos besoins */
+    overflow-y: auto;
+}
+
+.table {
+    margin-bottom: 0;
+}
+
+.pagination-section {
+    flex-shrink: 0;
+    margin-top: auto;
+}
+
+.search-box {
+    position: relative;
+}
+
+.search-box i {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #6c757d;
+}
+
+.search-box input {
+    padding-left: 30px;
+}
+
+.filter-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.employee-list {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    background: #e9ecef;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: #495057;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 5px;
+}
+
+.table th {
+    background: #f8f9fa;
+    font-weight: 600;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+/* Animation de fondu */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .filter-buttons {
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        margin-top: 10px;
+    }
+    
+    .page-header {
+        flex-direction: column;
+        gap: 10px;
+        align-items: flex-start;
+    }
+}
+</style>

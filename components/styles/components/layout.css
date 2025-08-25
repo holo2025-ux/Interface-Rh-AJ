@@ -1,0 +1,30 @@
+/* Layout Component Styles */
+.app-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+.main-content {
+    flex: 1;
+    margin-left: 250px;
+    padding: 57px 0 0;
+    min-height: 100vh;
+    transition: var(--transition-default);
+}
+
+.content-container {
+    padding: 2rem;
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .main-content {
+        margin-left: 0;
+    }
+
+    .content-container {
+        padding: 1rem;
+    }
+}

@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEO Industry SA - Nouvelle Page</title>
+    
+    <!-- Styles -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="../components/styles/sidebar.css" rel="stylesheet">
+    <link href="../components/styles/header.css" rel="stylesheet">
+    <link href="../components/styles/header-elements.css" rel="stylesheet">
+    <link href="../components/styles/layout.css" rel="stylesheet">
+    <link href="../components/styles/new-page.css" rel="stylesheet">
+    <link href="../components/styles/components/dropdown.css" rel="stylesheet">
+    
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../components/js/router.js"></script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+    <aside class="sidebar-main">
+            <div class="logo-container">
+                <div class="logo-wrapper">
+                    <img src="../img/LOGO.png" alt="NEO Industry SA Logo" class="company-logo">
+                    <div class="logo-text">
+                        <h4>NEO Industry SA</h4>
+                        <p class="small">DRH & Affaires Juridiques</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Section RH -->
+            <div class="menu-section">
+                <div class="menu-title">Ressources Humaines</div>
+                <nav class="nav flex-column">
+                    <a class="nav-link" href="dashboard.html">
+                        <i class="fas fa-tachometer-alt"></i> Dashboard
+                    </a>
+                    <a class="nav-link" href="employee-management.html">
+                        <i class="fas fa-users"></i> Gestion du Personnel
+                    </a>
+                    <a class="nav-link" href="recruitment.html">
+                        <i class="fas fa-user-plus"></i> Recrutement
+                    </a>
+                    <a class="nav-link" href="training.html">
+                        <i class="fas fa-graduation-cap"></i> Formation
+                    </a>
+                    <a class="nav-link" href="evaluation.html">
+                        <i class="fas fa-chart-line"></i> Évaluation
+                    </a>
+                    <a class="nav-link" href="payroll.html">
+                        <i class="fas fa-money-bill-wave"></i> Paie
+                    </a>
+                    <a class="nav-link" href="leaves.html">
+                        <i class="fas fa-calendar-alt"></i> Congés
+                    </a>
+                </nav>
+            </div>
+
+            <!-- Section Affaires Juridiques -->
+            <div class="menu-section">
+                <div class="menu-title">Affaires Juridiques</div>
+                <nav class="nav flex-column">
+                    <a class="nav-link" href="contracts.html">
+                        <i class="fas fa-file-contract"></i> Contrats
+                    </a>
+                    <a class="nav-link" href="litigation.html">
+                        <i class="fas fa-gavel"></i> Contentieux
+                    </a>
+                    <a class="nav-link" href="compliance.html">
+                        <i class="fas fa-balance-scale"></i> Conformité
+                    </a>
+                    <a class="nav-link" href="legal-docs.html">
+                        <i class="fas fa-stamp"></i> Documents Légaux
+                    </a>
+                    <a class="nav-link" href="partnerships.html">
+                        <i class="fas fa-handshake"></i> Partenariats
+                    </a>
+                </nav>
+            </div>
+
+            <!-- Section Administration -->
+            <div class="menu-section">
+                <div class="menu-title">Administration</div>
+                <nav class="nav flex-column">
+                    <a class="nav-link" href="settings.html">
+                        <i class="fas fa-cog"></i> Paramètres
+                    </a>
+                    <a class="nav-link" href="reports.html">
+                        <i class="fas fa-file-alt"></i> Rapports
+                    </a>
+                    <a class="nav-link" href="notifications.html">
+                        <i class="fas fa-bell"></i> Notifications
+                    </a>
+                </nav>
+            </div>
+        </aside>
+
+    <div class="main-content">
+            <!-- Header/Navbar -->
+            <header class="main-header">
+                <div class="head-cont">
+                    <!-- Bouton de toggle pour la sidebar -->
+                    <button class="side-toggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+
+                    <!-- Titre de la page -->
+                    <div class="page-titre">
+                        <h1>Dashboard</h1>
+                        <nav aria-label="breadcrumb">
+                            <ol class="bread">
+                                <li class="bread-item"><a href="#">Accueil</a></li>
+                                <li class="bread-item active" aria-current="page">Dashboard</li>
+                            </ol>
+                        </nav>
+                    </div>
+
+                    <!-- Actions rapides -->
+                    <div class="quick-actions">
+                        <!-- Calendrier -->
+                        <div class="calendar-container">
+                            <button class="calendar-trigger">
+                                <i class="fas fa-calendar-alt"></i>
+                                <span class="current-date">19 Août 2025</span>
+                            </button>
+                            <div class="calendar-dropdown">
+                                <div class="calendar-header">
+                                    <button class="calendar-nav prev"><i class="fas fa-chevron-left"></i></button>
+                                    <h3 class="calendar-title">Août 2025</h3>
+                                    <button class="calendar-nav next"><i class="fas fa-chevron-right"></i></button>
+                                </div>
+                                <div class="calendar-weekdays">
+                                    <span>Lun</span>
+                                    <span>Mar</span>
+                                    <span>Mer</span>
+                                    <span>Jeu</span>
+                                    <span>Ven</span>
+                                    <span>Sam</span>
+                                    <span>Dim</span>
+                                </div>
+                                <div class="calendar-days">
+                                    <!-- Les jours seront générés dynamiquement -->
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Recherche -->
+                        <div class="search-container">
+                            <div class="search-wrapper">
+                                <i class="fas fa-search search-icon"></i>
+                                <input type="search" placeholder="Rechercher dans l'application..." class="search-input">
+                                <button class="search-clear" aria-label="Effacer la recherche">
+                                    <i class="fas fa-times"></i>
+                                </button>
+                            </div>
+                            <div class="search-dropdown">
+                                <div class="search-suggestions">
+                                    <div class="suggestion-group">
+                                        <h6>Suggestions rapides</h6>
+                                        <div class="suggestion-items">
+                                            <a href="#" class="suggestion-item">
+                                                <i class="fas fa-users"></i>
+                                                <span>Gestion du personnel</span>
+                                            </a>
+                                            <a href="#" class="suggestion-item">
+                                                <i class="fas fa-file-contract"></i>
+                                                <span>Contrats</span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Notifications -->
+                        <div class="notification-container">
+                            <button class="notification-icon" aria-label="Notifications">
+                                <i class="fas fa-bell"></i>
+                                <span class="notification-badge" aria-label="3 notifications non lues">3</span>
+                            </button>
+                            <div class="notification-dropdown">
+                                <div class="notification-header">
+                                    <h6>Notifications</h6>
+                                    <button class="mark-all-read">Tout marquer comme lu</button>
+                                </div>
+                                <div class="notification-list">
+                                    <!-- Les notifications seront ajoutées dynamiquement ici -->
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Profil utilisateur -->
+                        <div class="user-profile-container" id="profileContainer">
+                            <button class="user-profile-button">
+                                <img src="../img/user-avatar.png" alt="Photo de profil" class="profile-image">
+                                <div class="profile-info">
+                                    <span class="user-name">John Doe</span>
+                                    <span class="user-role">Administrateur RH</span>
+                                </div>
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                            <div class="profile-dropdown" id="profileDropdown">
+                                <div class="dropdown-header">
+                                    <img src="../img/user-avatar.png" alt="Photo de profil" class="dropdown-profile-image">
+                                    <div class="dropdown-profile-info">
+                                        <div class="dropdown-name">John Doe</div>
+                                        <div class="dropdown-email">john.doe@neo-industry.com</div>
+                                    </div>
+                                </div>
+                                <div class="dropdown-divider"></div>
+                                <div class="dropdown-section">
+                                    <h6 class="dropdown-section-title">Menu rapide</h6>
+                                    <ul class="dropdown-menu">
+                                        <li>
+                                            <a href="#profile" class="dropdown-item">
+                                                <i class="fas fa-user"></i>
+                                                <span class="dropdown-item-content">
+                                                    <span class="item-title">Mon Profil</span>
+                                                    <span class="item-description">Voir et modifier mes informations</span>
+                                                </span>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="#settings" class="dropdown-item">
+                                                <i class="fas fa-cog"></i>
+                                                <span class="dropdown-item-content">
+                                                    <span class="item-title">Paramètres</span>
+                                                    <span class="item-description">Configuration du compte</span>
+                                                </span>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="#notifications" class="dropdown-item">
+                                                <i class="fas fa-bell"></i>
+                                                <span class="dropdown-item-content">
+                                                    <span class="item-title">Notifications</span>
+                                                    <span class="item-description">Gérer mes alertes</span>
+                                                </span>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="dropdown-divider"></div>
+                                <div class="dropdown-section">
+                                    <ul class="dropdown-menu">
+                                        <li>
+                                            <a href="#logout" class="dropdown-item logout">
+                                                <i class="fas fa-sign-out-alt"></i>
+                                                <span class="dropdown-item-content">
+                                                    <span class="item-title">Déconnexion</span>
+                                                    <span class="item-description">Quitter l'application</span>
+                                                </span>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Contenu Principal -->
+            <div class="content-cont">
+                <div class="dash-row">
+                    <div class="card-dash">
+                        <div class="card-dash-inner">
+                            <div class="card-dash-body">
+                                <i class="fas fa-users fa-lg mb-1 text-primary"></i>
+                                <h6 class="card-dash-titre">Employés actifs</h6>
+                                <h2 class="card-dash-val">600</h2>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-dash">
+                        <div class="card-dash-inner">
+                            <div class="card-dash-body">
+                                <i class="fas fa-user-plus fa-lg mb-1 text-success"></i>
+                                <h6 class="card-dash-titre">Nouveaux arrivés</h6>
+                                <h2 class="card-dash-val">12</h2>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-dash">
+                        <div class="card-dash-inner">
+                            <div class="card-dash-body">
+                                <i class="fas fa-graduation-cap fa-lg mb-1 text-warning"></i>
+                                <h6 class="card-dash-titre">Formations en cours</h6>
+                                <h2 class="card-dash-val">5</h2>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-dash">
+                        <div class="card-dash-inner">
+                            <div class="card-dash-body">
+                                <i class="fas fa-calendar-alt fa-lg mb-1 text-info"></i>
+                                <h6 class="card-dash-titre">Congés en cours</h6>
+                                <h2 class="card-dash-val">18</h2>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-dash">
+                        <div class="card-dash-inner">
+                            <div class="card-dash-body">
+                                <i class="fas fa-file-excel fa-lg mb-1 text-danger"></i>
+                                <h6 class="card-dash-titre">Contrats expirés</h6>
+                                <h2 class="card-dash-val">7</h2>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-dash">
+                        <div class="card-dash-inner">
+                            <div class="card-dash-body">
+                                <i class="fas fa-chart-pie fa-lg mb-1 text-secondary"></i>
+                                <h6 class="card-dash-titre">Répartition des contrats</h6>
+                                <h2 class="card-dash-val">--</h2>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../components/js/dynamic-navigation.js"></script>
+    <script src="../components/js/new-page.js"></script>
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+   
+</body>
+</html>

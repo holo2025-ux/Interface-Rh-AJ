@@ -1,0 +1,96 @@
+/* Structure principale */
+.app-container {
+    display: flex;
+    min-height: 100vh;
+    background-color: #f8f9fa;
+}
+
+/* Style pour le conteneur principal */
+.main-content {
+    flex: 1;
+    margin-left: 250px;
+    padding-top: 57px; /* Exactement la hauteur de la navbar */
+    min-height: 100vh;
+    background: #f8f9fa;
+    position: relative;
+}
+
+/* Conteneur du contenu */
+.content-container {
+    padding: 2rem 2rem;
+    max-width: 1600px;
+    margin: 0 auto;
+    background: #f8f9fa;
+    margin-top: 20px; /* Ajoute de l'espace supplémentaire sous la navbar */
+}
+
+/* Styles de base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f8f9fa;
+    color: #152238;
+    line-height: 1.6;
+}
+
+/* Scrollbar personnalisée */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(21, 34, 56, 0.1);
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(228, 176, 74, 0.3);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(228, 176, 74, 0.5);
+}
+
+/* Animation de chargement des composants */
+.fade-in {
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Styles pour les conteneurs des composants */
+#sidebar-container,
+#header-container {
+    opacity: 0;
+    animation: fadeIn 0.3s ease-in-out forwards;
+}
+
+/* Media queries pour la responsivité */
+@media (max-width: 1024px) {
+    .main-content {
+        margin-left: 0;
+    }
+    
+    #sidebar-container {
+        transform: translateX(-100%);
+        transition: transform 0.3s ease-in-out;
+    }
+    
+    #sidebar-container.active {
+        transform: translateX(0);
+    }
+}

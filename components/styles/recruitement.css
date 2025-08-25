@@ -1,0 +1,26 @@
+/* recruitement.css - Styles pour la page Recrutement */
+
+/* Exemple de structure de base, à compléter selon besoins */
+.recruit-header {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+}
+.recruit-section {
+    background: #f8f9fa;
+    border-radius: 8px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+}
+.recruit-btn {
+    background: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    padding: 0.5rem 1.5rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.recruit-btn:hover {
+    background: #0056b3;
+}
